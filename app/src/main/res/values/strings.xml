@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AndroidIsCool</string>
+    <string name="display">Показать сообщение</string>
+    <string name="share">Отправить по почте</string>
+    <string name="message_title">Сообщение</string>
+    <string name="email_not_found">Почтовое приложение не найдено</string>
+</resources>
